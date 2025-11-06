@@ -1,0 +1,124 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0; 
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #333;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+img {
+    width: 100px;
+    height: 100px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+/* Link Styles */
+a:link {
+    color: blue;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:active {
+    color: red;
+}
+
+a:hover {
+    color: orange;
+    text-decoration: underline;
+}
+
+li {
+    margin-bottom: 50px;
+}
+
+.im {
+    width: 100px;
+    height: 100px;
+}
+
+p {
+    font-size: 20px;
+    text-align: justify;
+    margin: 40px;
+}
+
+.t {
+    border: none;
+    padding: 10px;
+}
+
+.t2 {
+    border: none;
+    width: 0px;
+}
+
+.t3 {
+    width: 50%;
+    margin: auto;
+}
+
+
+label {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.inp {
+    width: 250px;
+    height: 30px;
+    border-radius: 20px;
+    padding-left: 10px;
+}
+.btn {
+    width: 100px;
+    height: 35px;
+    border-radius: 20px;
+    color: brown;
+    font-weight: bold;
+    cursor: pointer;
+}
+select {
+    width: 85px;
+    height: 30px;
+    border-radius: 20px;
+}
+
+textarea {
+    width: 250px;
+    height: 80px;
+    border-radius: 20px;
+}
+
+/* Background for table rows */
+tr[style*="background-color:orangered"] {
+    background-color: orangered;
+}
+
+tr[style*="background-color:lightsalmon"] {
+    background-color: lightsalmon;
+    background-image: url('row-bg.jpg'); /* Optional background image for rows */
+    background-repeat: no-repeat;
+    background-size: cover;
+}

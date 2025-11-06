@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <table>
+        <tr style="height: 120px; background-color:orangered;">
+            <td>
+                <img src="logo.png" alt="Logo">
+            </td>
+            <td colspan="4" style="text-align: center;">
+                <h1>Lokmata Devi Ahilya bai Holkar, Rajkiya Engineering College, Mainpuri</h1>
+            </td>
+        </tr>
+        <tr style="text-align: center; font-weight: bold; background-color: lightsalmon;">
+            <td><a href="index.html">Home</a></td>
+            <td><a href="login.html">Login</a></td>
+            <td><a href="registration.html">Registration</a></td>
+            <td><a href="catalogue.html">Catalogue</a></td>
+            <td><a href="cart.html">Cart</a></td>
+        </tr>
+        <tr style="height: 400px;">
+            <td style="width: 20%;">
+                <ul style="list-style-type: none; padding: 0; font-weight: bold; font-size: 30px;">
+                    <li>CSE</li>
+                    <li>ECE</li>
+                    <li>EEE</li>
+                    <li>CIVIL</li>
+                </ul>
+            </td>
+            <td colspan="4" style="text-align: center;">
+                <h1 style="color: brown;">REGISTRATION</h1>
+                <form action="" method="post" onsubmit="return validateForm()">
+                    <table class="t3">
+                        <tr>
+                            <td class="t2"><label for="name">Name</label></td>
+                            <td class="t2"><input class="inp" type="text" id="name" placeholder="Enter Name"></td>
+                        </tr>
+                        <tr>
+                            <td class="t2"><label for="password">Password</label></td>
+                            <td class="t2"><input class="inp" type="password" id="password" placeholder="Enter Password"></td>
+                        </tr>
+                        <tr>
+                            <td class="t2"><label for="email">Email Id</label></td>
+                            <td class="t2"><input class="inp" type="email" id="email" placeholder="Enter Email Id"></td>
+                        </tr>
+                        <tr>
+                            <td class="t2"><label for="mobile">Mobile No</label></td>
+                            <td class="t2"><input class="inp" type="number" id="mobile" placeholder="Enter Mobile Number"></td>
+                        </tr>
+                        <tr>
+                            <td class="t2"><label for="sex">Sex</label></td>
+                            <td class="t2"><input  class="r" type="radio" name="sex" value="Male">Male<input class="r" type="radio" name="sex" value="Female">Female</td>
+                        </tr>
+                        <tr>
+                            <td class="t2"><label for="dob">Date of birth</label></td>
+                            <td class="t2">
+                                <select name="date" id="date">
+                                    <option value="">Date</option>
+                                    <!-- Add options 1-31 -->
+                                </select>
+                                <select name="month" id="month">
+                                    <option value="">Month</option>
+                                    <option value="January">January</option>
+                                    <option value="February">February</option>
+                                    <option value="March">March</option>
+                                    <option value="April">April</option>
+                                    <option value="May">May</option>
+                                    <option value="June">June</option>
+                                    <option value="July">July</option>
+                                    <option value="August">August</option>
+                                    <option value="September">September</option>
+                                    <option value="October">October</option>
+                                    <option value="November">November</option>
+                                    <option value="December">December</option>
+                                </select>
+                                <select name="year" id="year">
+                                    <option value="">Year</option>
+                                    
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="t2"><label for="language">Language Knowledge</label></td>
+                            <td class="t2">
+                                <input class="r" type="checkbox" name="language" value="Hindi">English
+                                <input class="r" type="checkbox" name="language" value="English">Telugu
+                                <input class="r" type="checkbox" name="language" value="French">Hindi
+                                <input class="r" type="checkbox" name="language" value="German">Tamil
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="t2"><label for="address">Address</label></td>
+                            <td class="t2"><textarea class="inp" name="address" id="address"></textarea></td>
+                        </tr>
+                        <tr>
+                            <td class="t2"><input class="btn" type="submit" value="Register"></td>
+                            <td class="t2"><input class="btn" type="reset" value="Reset"></td>
+                        </tr>
+                    </table>
+                </form>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
